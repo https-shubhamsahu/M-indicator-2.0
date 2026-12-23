@@ -25,6 +25,7 @@ const pages = {
 const style = `<style>
 :root{--notice-h:40px}
 .concept-notice{position:fixed;top:0;left:0;right:0;height:var(--notice-h);z-index:1001;display:flex;align-items:center;justify-content:center;padding:0 16px;background:#1A1A1A;color:#fff;font:500 14px/1.4 'Inter',system-ui,sans-serif;text-align:center}
+.concept-notice p{margin:0;max-width:none;color:inherit;font:inherit}
 .concept-notice a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 body{padding-top:var(--notice-h)}
 .navbar{top:var(--notice-h)!important}
