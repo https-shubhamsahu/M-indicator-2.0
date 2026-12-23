@@ -1,9 +1,11 @@
 import { defineConfig } from 'vite'
 import { resolve } from 'path'
+import conceptNotice from './concept-notice.js'
 
 export default defineConfig({
     // GitHub Pages serves from /M-indicator-2.0/ subdirectory
     base: '/M-indicator-2.0/',
+    plugins: [conceptNotice()],
     // Build configuration
     build: {
         outDir: 'dist',

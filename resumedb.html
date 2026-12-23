@@ -646,7 +646,7 @@
           </svg>
         </a>
       </div>
-      <p class="drawer-copyright">&copy; 2026 Mobond App · Built for the Indian Commuter</p>
+      <p class="drawer-copyright">Unofficial concept. m-Indicator belongs to Mobond.</p>
     </div>
   </aside>
 
@@ -760,7 +760,7 @@
                             <polyline points="17 8 12 3 7 8"></polyline>
                             <line x1="12" y1="3" x2="12" y2="15"></line>
                         </svg>
-                        <button class="upload-btn">Upload Resume</button>
+                        <button class="upload-btn" disabled>Upload Resume (demo)</button>
                     </div>
 
                     <div class="settings-card">
@@ -776,7 +776,7 @@
                         <div class="form-group">
                             <label class="form-label">Current Monthly Salary Range</label>
                             <div class="form-input-wrapper">
-                                <select class="form-input">
+                                <select class="form-input" disabled>
                                     <option>--select--</option>
                                     <option>Below ₹15,000</option>
                                     <option>₹15,000 - ₹30,000</option>
@@ -792,7 +792,7 @@
 
                         <div class="form-group">
                             <label class="form-label">Home Pincode</label>
-                            <input type="text" class="form-input" placeholder="Enter your pincode">
+                            <input type="text" class="form-input" placeholder="Enter your pincode" disabled>
                         </div>
 
                         <div class="toggle-row" style="margin-bottom: 0;">
@@ -822,11 +822,10 @@
             <div class="cc-container reveal">
                 <div class="cc-eyebrow">🏢 Join the Team</div>
                 <h2>Work at Mobond</h2>
-                <p>Join the team that simplifies transit for millions of commuters every day. Drop your details and
-                    we'll be in touch.</p>
+                <p>A mock-up of a careers form. It is switched off, and nothing typed on this page is sent or stored.</p>
 
                 <div class="cc-form-card">
-                    <form class="cc-form" onsubmit="handleApply(event)">
+                    <form class="cc-form"><fieldset disabled style="border:0;padding:0;margin:0;min-width:0">
 
                         <div class="cc-grid">
                             <div class="cc-field">
@@ -883,10 +882,10 @@
                                 <line x1="22" y1="2" x2="11" y2="13"></line>
                                 <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
                             </svg>
-                            Send Application
+                            Demo only, not sent
                         </button>
-                    </form>
-                    <div class="cc-form-footer">We typically respond within 2–3 business days · careers@mobond.com
+                    </fieldset></form>
+                    <div class="cc-form-footer">For real openings, contact Mobond directly.
                     </div>
                 </div>
             </div>
@@ -906,22 +905,6 @@
             }, { threshold: 0.15 });
             reveals.forEach(reveal => revealObserver.observe(reveal));
         });
-
-        function handleApply(e) {
-            e.preventDefault();
-            const btn = e.target.querySelector('.cc-btn');
-            btn.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Application Sent!`;
-            btn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
-            btn.style.boxShadow = '0 8px 32px rgba(34, 197, 94, 0.4)';
-            btn.disabled = true;
-            setTimeout(() => {
-                e.target.reset();
-                btn.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg> Send Application`;
-                btn.style.background = '';
-                btn.style.boxShadow = '';
-                btn.disabled = false;
-            }, 4000);
-        }
     </script>
 
     <!-- Footer -->
@@ -988,7 +971,7 @@
             </div>
         </div>
         <div class="container footer-bottom">
-            <p>&copy; 2026 Mobond App. All rights reserved.</p>
+            <p>Unofficial design concept by Shubham Sahu. The m-Indicator name, logo and app belong to Mobond.</p>
         </div>
     </footer>
 </body>
